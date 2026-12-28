@@ -4,7 +4,7 @@ An interactive reference to the taxes, duties, levies, contributions and governm
 
 The atlas covers both payments made directly and costs that may be passed on through wages, prices, rents and investment returns. It distinguishes taxes from fees, penalties, regulatory charges and policy proposals.
 
-![Tax Atlas screenshot](https://github.com/user-attachments/assets/9dfc7050-53d5-431f-bf65-619f33806795)
+![October 2026 atlas screenshot](https://github.com/user-attachments/assets/9dfc7050-53d5-431f-bf65-619f33806795)
 
 ## Explore the atlas
 
@@ -12,11 +12,15 @@ The atlas covers both payments made directly and costs that may be passed on thr
 
 The site is a self-contained HTML page. No account, installation or build step is required.
 
-You can browse by category, search for individual measures, filter by legal form or policy status, and open entries for more detail. Separate views cover local charges, less visible tax burdens, household life events, wealth transfers and possible future tax bases.
+You can browse by category, search for individual measures, filter by layer or policy status, and open entries for more detail. Separate views cover local charges, less visible tax burdens, household life events, wealth transfers and possible future tax bases.
 
 ## Coverage
 
-The catalogue contains **263 records**, including reconciliation against the UK Budgets of **2025 and 28 October 2026**. The count refers to catalogue records, not 263 separate taxes: some entries describe allowances, changes to existing taxes, fees, enforcement penalties or policy scenarios.
+The [28 December 2026 review](AUDIT-2026-12-28.md) expands the catalogue to **305 records**. The dashboard excludes ten cross-references, leaving **295 entries** across 14 categories. They include taxes, fees, reliefs, regulatory costs, enforcement powers, past measures and future scenarios.
+
+The review covers the proposed BBC National Media Licence, West Berkshire’s banded garden waste prices, vacant homes, rental energy standards and compulsory purchase. It also updates devolved budgets, registration fees, investment rules, transport and tax collection.
+
+Search for a phrase such as `bin collection wealth tax`, `BBC pseudo license tax` or `private property grab` to find the corresponding official measures. Open a result for its scope, timing, sources and related entries. In the standalone page, add `#item-265` to the address to open the English empty homes entry directly.
 
 Each record identifies, where applicable:
 
@@ -26,11 +30,9 @@ Each record identifies, where applicable:
 - Geographic scope across England, Scotland, Wales and Northern Ireland
 - Whether the measure is in force, announced for a future date or still under consideration
 
-The October 2026 audit corrects the cash ISA reversal, the cumulative four-percentage-point savings and property income tax increases, and commencement dates for vaping duty and other measures. It also covers pensions, high-value residential property, securities transfers, VAT, gambling duties, banking taxes and other measures. The [audit report](AUDIT-2026-10-29.md) records corrections, additions and source links. Future commencement dates are distinguished from measures already in effect.
+### Previous reviews
 
-A [follow-up review](AUDIT-2026-10-29-claude.md) the same day fixed the geography of the domestic electricity VAT zero rate, corrected several legislative citations, brought older entries up to date with Budget 2025 measures that took effect in April 2026, filled in payer and bearer details for the Budget 2026 entries, and added five missing measures, including VAT on private school fees and the Winter Fuel Payment charge. Duplicate Budget entries are now flagged as cross-references, so the dashboard counts 254 entries after cross-references, including charges and non-tax mechanisms.
-
-The [consolidated 29 October cross-audit](AUDIT-2026-10-29-final.md) reconciles the ChatGPT-6 and Claude reviews, records the final corrections and makes the remaining verification limits explicit.
+The [October Budget review](AUDIT-2026-10-29.md), [follow-up review](AUDIT-2026-10-29-claude.md) and [consolidated audit](AUDIT-2026-10-29-final.md) describe the October edition. Their counts and policy summaries reflect that date.
 
 ## How to read it
 
